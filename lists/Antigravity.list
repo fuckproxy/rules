@@ -1,0 +1,94 @@
+# Antigravity 相关域名
+# 按官方企业网络白名单和社区 list 整理；社区补充域名的归属与必要性待核验
+# 格式与 Claude.list 相同：不带策略名，策略组由模板里的 ruleset= 指定
+
+# 官网、远程控制与功能开关
+DOMAIN-SUFFIX,antigravity.google
+DOMAIN-SUFFIX,antigravity.google.com
+DOMAIN-SUFFIX,antigravity.goog
+DOMAIN-SUFFIX,antigravity.google.dev
+DOMAIN-SUFFIX,antigravity-unleash.goog
+DOMAIN-SUFFIX,antigravity-auth.web.app
+
+# 个人版核心接口
+DOMAIN,daily-cloudcode-pa.googleapis.com
+DOMAIN,cloudcode-pa.googleapis.com
+DOMAIN,daily-cloudcode-pa.sandbox.googleapis.com
+DOMAIN,autopush-cloudcode-pa.sandbox.googleapis.com
+DOMAIN,preprod-daily-cloudcode-pa.sandbox.googleapis.com
+DOMAIN,aicode.googleapis.com
+DOMAIN,autopush-aicode.sandbox.googleapis.com
+DOMAIN,agentaicode.googleapis.com
+DOMAIN,antigravity-pa.googleapis.com
+DOMAIN,antigravity.googleapis.com
+DOMAIN,cloudaicompanion.googleapis.com
+DOMAIN,cloudcode-experiments.googleapis.com
+DOMAIN,jetski-webchannel.googleapis.com
+DOMAIN,generativelanguage.googleapis.com
+
+# 官方企业白名单：编排、模型与 Discovery Engine
+# 来源：https://antigravity.google/docs/enterprise
+DOMAIN,businessaicode.googleapis.com
+DOMAIN,businessaicode.us.rep.googleapis.com
+DOMAIN,businessaicode.eu.rep.googleapis.com
+DOMAIN,businessaicode.mtls.googleapis.com
+DOMAIN,aiplatform.googleapis.com
+DOMAIN,aiplatform.us.rep.googleapis.com
+DOMAIN,aiplatform.eu.rep.googleapis.com
+DOMAIN,aiplatform.mtls.googleapis.com
+DOMAIN,discoveryengine.googleapis.com
+DOMAIN,us-discoveryengine.googleapis.com
+DOMAIN,eu-discoveryengine.googleapis.com
+DOMAIN,discoveryengine.mtls.googleapis.com
+DOMAIN,us-discoveryengine.mtls.googleapis.com
+DOMAIN,eu-discoveryengine.mtls.googleapis.com
+
+# 更新检查
+DOMAIN,antigravity-cli-auto-updater-974169037036.us-central1.run.app
+DOMAIN,antigravity-hub-auto-updater-974169037036.us-central1.run.app
+DOMAIN,antigravity-ide-auto-updater-974169037036.us-central1.run.app
+DOMAIN,antigravity-auto-updater-974169037036.us-central1.run.app
+
+# 可选：共享登录、Passkey 和账号校验
+# 会影响其他 Google 登录，不建议在 Google 登录已经走支持地区时重复启用
+DOMAIN,accounts.google.com
+DOMAIN,oauth2.googleapis.com
+DOMAIN,oauth2.mtls.googleapis.com
+DOMAIN,www.googleapis.com
+DOMAIN,myaccount.google.com
+DOMAIN,ogs.google.com
+DOMAIN,lh3.googleusercontent.com
+DOMAIN,sts.googleapis.com
+DOMAIN,securetoken.googleapis.com
+DOMAIN,identitytoolkit.googleapis.com
+DOMAIN-SUFFIX,ua5v.com
+DOMAIN-SUFFIX,cable.auth.com
+
+# 可选：共享下载
+# storage.googleapis.com 也用于其他 Google 下载；官方说明安装包在 /antigravity-public/
+DOMAIN,storage.googleapis.com
+DOMAIN,edgedl.me.gvt1.com
+
+# 可选：监控、反馈与客户端服务
+DOMAIN,play.googleapis.com
+DOMAIN,feedback-pa.googleapis.com
+DOMAIN,firebaselogging-pa.googleapis.com
+
+# 可选：浏览器自动化驱动下载
+DOMAIN,playwright.azureedge.net
+DOMAIN,playwright-akamai.azureedge.net
+DOMAIN,playwright-verizon.azureedge.net
+DOMAIN,cdn.playwright.dev
+
+# 可选：关键词兜底
+# 能覆盖以后新增的 antigravity 主机名，也可能误伤名称里带这个词的无关域名
+DOMAIN-KEYWORD,antigravity
+
+# 以下范围过宽，默认不启用
+# DOMAIN-SUFFIX,rep.googleapis.com
+# DOMAIN-SUFFIX,gstatic.com
+# DOMAIN-SUFFIX,googleapis.com
+# DOMAIN-SUFFIX,googleusercontent.com
+# DOMAIN-SUFFIX,google.com
+# DOMAIN-SUFFIX,us-central1.run.app
+# DOMAIN-SUFFIX,open-vsx.org
